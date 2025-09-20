@@ -1,0 +1,102 @@
+.wrap {
+    background-color: rgb(0, 13, 41);
+    padding: 70px;
+    color: rgb(251, 255, 238);
+    border-radius: 20px;
+    margin: 30px 20px;
+}
+.top {
+    text-align: right;
+    font-size: 27px;
+    font-weight: bold;
+}
+.span1 {
+    color: aqua;
+}
+.span2 {
+    color: lime;
+}
+.line {
+    color: yellow;
+}
+.title {
+    font-size: 40px;
+}
+.span {
+    color: yellow;
+    text-decoration: line-through;
+}
+.pic {
+    width: 52px;
+    vertical-align: bottom;
+    margin-left: 25px;
+}
+.text {
+    font-size: 27px;
+    line-height: 1.6;
+    text-align: right;
+}
+.buttons {
+    border: 3px solid white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+.btn {
+    font-size: 25px;
+    padding: 9px 25px;
+    background-color: transparent;
+    border-radius: 10px;
+    text-transform: capitalize;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.2s all linear;
+}
+.btn:hover {
+    border-color: white;
+    background-color: white;
+    color: black;
+}
+.primary {
+    color: aqua;
+    border: 2px solid aqua;
+}
+.success {
+    color: lime;
+    border: 2px solid lime;
+}
+.danger {
+    color: magenta;
+    border: 2px solid magenta;
+}
+.warning {
+    color: orange;
+    border: 2px solid orange;
+}
+.box {
+    font-size: 25px;
+    background-color: rgb(212, 212, 212);
+    color: black;
+    padding: 35px;
+    line-height: 1.5;
+    border-left: 12px dotted teal;
+    border-right: 15px double green;
+    border-top: 10px solid blue;
+    border-bottom: 10px dashed red;
+    font-style: italic;
+    border-radius: 20px;
+    margin-bottom: 50px;
+}
+.differ {
+    font-weight: bold;
+    color: lime;
+}
+.linkdiv {
+    text-align: center;
+}
+.link {
+    color: rgb(76, 245, 220);
+    font-size: 30px;
+    font-style: italic;
+    text-decoration: overline;
+}
